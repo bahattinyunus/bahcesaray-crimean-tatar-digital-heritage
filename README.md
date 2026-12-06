@@ -321,3 +321,7 @@ Projedeki tarihi ve kültürel bilgiler aşağıdaki temel akademik kaynaklar te
 ## 📜 Lisans
 
 Bu proje [MIT Lisansı](https://opensource.org/licenses/MIT) altında lisanslanmıştır. Bilginin ve kültürün özgürce paylaşılmasını, bilimsel araştırmalarda kullanılmasını ve korunmasını destekliyoruz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
