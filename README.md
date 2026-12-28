@@ -4,6 +4,9 @@
 
 # 🕌 Bahçesaray Miras: Kırım Tatar Dijital Kültür Arşivi ve Portalı
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 🌐 **[İnteraktif Dijital Kültür Portalı'nı Keşfedin!](https://arch-yunus.github.io/Bahcesaray-Miras/)**
 *(Şiirleri satır satır çevirileriyle karşılaştırın, kültür öncülerinin biyografilerine göz atın ve NLP tabanlı canlı kelime analizcimizi tarayıcınızda deneyimleyin!)*
 
